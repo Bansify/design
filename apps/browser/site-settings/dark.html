@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site settings — Bansify (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Expressive Sub-Page Header (Dark Orion Storage / Network style) -->
+    <header class="relative overflow-hidden bg-gradient-to-b from-dark-surface-container-high via-dark-surface-container-low to-dark-surface px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+      <svg class="pointer-events-none absolute -top-6 -right-10 w-52 h-52 text-card-peach opacity-10" viewBox="0 0 100 100" aria-hidden="true">
+        <path fill="currentColor" d="M50 4 C56 4 59 11 65 13 C71 15 78 11 82 16 C87 20 84 27 86 33 C88 39 96 42 96 48 C96 54 89 58 87 64 C85 70 89 77 84 82 C79 87 72 84 66 86 C60 88 57 96 50 96 C43 96 40 88 34 86 C28 84 21 87 16 82 C11 77 15 70 13 64 C11 58 4 54 4 48 C4 42 12 39 14 33 C16 27 13 20 18 16 C22 11 29 15 35 13 C41 11 44 4 50 4 Z"></path>
+      </svg>
+
+      <div class="relative flex items-center justify-between">
+        <button data-component-id="button-icon-back-hero" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Settings" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-highest text-dark-on-surface hover:bg-dark-surface-bright transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-highest text-card-peach">
+          <span id="rules-summary" data-design-text-token="label-md" class="font-label text-label-md tabular-nums">4 allowed • 2 blocked</span>
+        </span>
+      </div>
+
+      <div class="relative flex flex-col gap-gutter-sm pt-gutter-xs">
+        <div class="relative w-16 h-16 flex items-center justify-center">
+          <svg class="absolute inset-0 w-16 h-16 text-dark-surface-container-highest" viewBox="0 0 100 100" aria-hidden="true">
+            <path fill="currentColor" d="M50 4 C56 4 59 11 65 13 C71 15 78 11 82 16 C87 20 84 27 86 33 C88 39 96 42 96 48 C96 54 89 58 87 64 C85 70 89 77 84 82 C79 87 72 84 66 86 C60 88 57 96 50 96 C43 96 40 88 34 86 C28 84 21 87 16 82 C11 77 15 70 13 64 C11 58 4 54 4 48 C4 42 12 39 14 33 C16 27 13 20 18 16 C22 11 29 15 35 13 C41 11 44 4 50 4 Z"></path>
+          </svg>
+          <span class="material-symbols-outlined icon-lg text-card-peach relative" aria-hidden="true">tune</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-2xs">
+          <h1 data-component-id="typography-hero-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Site settings</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Permissions, scripts, cookies &amp; media</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Content Section -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-content">
+        <h2 id="section-content" data-design-text-token="label-lg" class="font-headline text-label-lg text-dark-primary px-gutter-xs">Content</h2>
+
+        <ul class="w-full flex flex-col gap-gutter-2xs">
+          <!-- JavaScript (ON) -->
+          <li>
+            <button type="button" role="switch" aria-checked="true" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-t-lg rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">code</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">JavaScript</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Allowed (recommended)</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-primary p-gutter-xs flex items-center justify-end shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-primary"></span>
+              </span>
+            </button>
+          </li>
+
+          <!-- Cookies (ON) -->
+          <li>
+            <button type="button" role="switch" aria-checked="true" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">cookie</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Cookies</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Allowed</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-primary p-gutter-xs flex items-center justify-end shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-primary"></span>
+              </span>
+            </button>
+          </li>
+
+          <!-- Pop-ups and redirects (OFF) -->
+          <li>
+            <button type="button" role="switch" aria-checked="false" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-rose text-on-card-rose flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">web_asset_off</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Pop-ups and redirects</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Blocked (recommended)</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-surface-container-highest p-gutter-xs flex items-center justify-start shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-surface-variant"></span>
+              </span>
+            </button>
+          </li>
+
+          <!-- Images (ON) -->
+          <li>
+            <button type="button" role="switch" aria-checked="true" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-mint text-on-card-mint flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">image</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Images</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Show images on web pages</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-primary p-gutter-xs flex items-center justify-end shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-primary"></span>
+              </span>
+            </button>
+          </li>
+
+          <!-- Desktop site (OFF) -->
+          <li>
+            <button type="button" role="switch" aria-checked="false" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-cyan text-on-card-cyan flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">desktop_windows</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Desktop site</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Request mobile view by default</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-surface-container-highest p-gutter-xs flex items-center justify-start shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-surface-variant"></span>
+              </span>
+            </button>
+          </li>
+
+          <!-- Autoplay media (ON) -->
+          <li>
+            <button type="button" role="switch" aria-checked="true" class="site-toggle w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-t-sm rounded-b-lg text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-peach text-on-card-peach flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">play_circle</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Autoplay media</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Allowed</span>
+              </span>
+              <span class="toggle-track w-11 h-6 rounded-full bg-dark-primary p-gutter-xs flex items-center justify-end shrink-0 transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-dark-on-primary"></span>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var toggles = document.querySelectorAll('.site-toggle');
+      var summary = document.getElementById('rules-summary');
+
+      function updateSummary() {
+        var onCount = 0;
+        var offCount = 0;
+        toggles.forEach(function (t) {
+          if (t.getAttribute('aria-checked') === 'true') onCount++;
+          else offCount++;
+        });
+        if (summary) summary.textContent = onCount + ' allowed • ' + offCount + ' blocked';
+      }
+
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var isOn = btn.getAttribute('aria-checked') === 'true';
+          var next = !isOn;
+          btn.setAttribute('aria-checked', next ? 'true' : 'false');
+          var track = btn.querySelector('.toggle-track');
+          var thumb = track.firstElementChild;
+          if (next) {
+            track.classList.add('bg-dark-primary', 'justify-end');
+            track.classList.remove('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.add('bg-dark-on-primary');
+            thumb.classList.remove('bg-dark-on-surface-variant');
+          } else {
+            track.classList.remove('bg-dark-primary', 'justify-end');
+            track.classList.add('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.remove('bg-dark-on-primary');
+            thumb.classList.add('bg-dark-on-surface-variant');
+          }
+          updateSummary();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

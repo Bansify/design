@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Bansify</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-surface relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Atmospheric Hero Wash + Top Chrome -->
+    <div class="relative bg-gradient-to-b from-card-purple/50 via-card-purple/15 to-light-surface pb-gutter-lg">
+      <!-- Top-Right Subtle Scalloped Watermark -->
+      <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -top-6 -right-10 w-56 h-56 text-light-primary opacity-10">
+        <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+      </svg>
+
+      <!-- Top Expressive Scalloped Chrome Bar -->
+      <header class="relative z-10 px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+        <button data-component-id="button-icon-home" data-component-type="button" data-component-variant="icon" type="button" aria-label="Home" class="relative inline-flex items-center justify-center w-11 h-11 text-light-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-surface-bright">
+            <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+          </svg>
+          <span class="material-symbols-outlined icon-md relative z-10" aria-hidden="true">home</span>
+        </button>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon-account" data-component-type="button" data-component-variant="icon" type="button" aria-label="Account and sync" class="relative inline-flex items-center justify-center w-11 h-11 hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-surface-bright">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="relative z-10 w-7 h-7 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span data-design-text-token="label-md" class="font-label text-label-md">P</span>
+            </span>
+          </button>
+
+          <button type="button" aria-label="3 open tabs" class="relative inline-flex items-center justify-center w-11 h-11 hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-surface-bright">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="relative z-10 w-5 h-5 rounded-sm border-2 border-light-on-surface flex items-center justify-center">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">3</span>
+            </span>
+          </button>
+
+          <button data-component-id="button-icon-more" data-component-type="button" data-component-variant="icon" type="button" aria-label="More options" class="relative inline-flex items-center justify-center w-11 h-11 text-light-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-surface-bright">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-md relative z-10" aria-hidden="true">more_vert</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Editorial Brand Lockup & Omnibox -->
+      <section class="relative z-10 px-page-margin pt-gutter-xs flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <!-- Scalloped Brand Emblem -->
+          <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-primary">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined text-light-on-primary relative z-10" style="font-size: 26px;" aria-hidden="true">explore</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface">Bansify</h1>
+              <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-2xs rounded-full bg-card-purple text-on-card-purple font-label text-label-md">Browser</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant inline-flex items-center gap-gutter-xs">
+              <span>Made In India</span>
+              <span class="material-symbols-outlined text-on-card-rose" style="font-variation-settings: &#39;FILL&#39; 1; font-size: 14px;" aria-label="love">favorite</span>
+              <span>Made For India</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Elevated Expressive Omnibox Card -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="w-full rounded-xl bg-light-surface-bright border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-xs focus-within:ring-2 focus-within:ring-light-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="relative w-10 h-10 flex items-center justify-center shrink-0">
+              <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-light-primary">
+                <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+              </svg>
+              <span class="material-symbols-outlined icon-md text-light-on-primary relative z-10" aria-hidden="true">search</span>
+            </span>
+
+            <input type="search" aria-label="Search or type web address" placeholder="Search or type web address" class="w-full bg-transparent border-0 p-0 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+
+            <button type="button" aria-label="Voice search" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">mic</span>
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between px-gutter-xs pt-gutter-2xs border-t border-light-outline-variant/50">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant inline-flex items-center gap-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+              <span>Private search • Tracker shield on</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Google</span>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- Main Content -->
+    <main class="relative z-10 flex-1 px-page-margin pb-gutter-xl flex flex-col gap-section">
+
+      <!-- 2x3 Scalloped Bento Stats & Actions Grid -->
+      <section class="grid grid-cols-3 items-stretch gap-gutter-sm" aria-label="Quick stats and tools">
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-purple opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-purple">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-purple relative z-10" aria-hidden="true">bookmark</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">0</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Bookmarks</span>
+          </div>
+        </button>
+
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-blue opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-blue">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-blue relative z-10" aria-hidden="true">menu_book</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">0</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Reading list</span>
+          </div>
+        </button>
+
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-mint opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-mint">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-mint relative z-10" aria-hidden="true">visibility_off</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-card-mint">Safe</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Incognito</span>
+          </div>
+        </button>
+
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-rose opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-rose">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-rose relative z-10" aria-hidden="true">shield</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">6</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Ads blocked</span>
+          </div>
+        </button>
+
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-cyan opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-cyan">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-cyan relative z-10" aria-hidden="true">data_saver_on</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">312 KB</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Data saved</span>
+          </div>
+        </button>
+
+        <button type="button" class="h-full relative overflow-hidden flex flex-col justify-between gap-gutter-sm p-gutter-md rounded-xl bg-light-surface-container hover:bg-light-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-4 -top-4 w-16 h-16 text-on-card-peach opacity-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+          <div class="relative w-9 h-9 flex items-center justify-center shrink-0">
+            <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-peach">
+              <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+            </svg>
+            <span class="material-symbols-outlined icon-sm text-on-card-peach relative z-10" aria-hidden="true">qr_code_scanner</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-card-peach">Scan</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">QR scanner</span>
+          </div>
+        </button>
+      </section>
+
+      <!-- Most Visited Card -->
+      <section class="rounded-xl bg-light-surface-container p-gutter-lg flex flex-col gap-gutter-md" aria-labelledby="most-visited-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="most-visited-heading" data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface-variant">Most visited</h2>
+          <button type="button" aria-label="Edit or add shortcuts" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-highest text-light-primary hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Edit / Add</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-5 gap-x-gutter-xs gap-y-gutter-md">
+          <a href="#mail" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-blue text-on-card-blue flex items-center justify-center">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">mail</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Mail</span>
+          </a>
+
+          <a href="#wikipedia" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-purple text-on-card-purple flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">W</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant truncate w-full">Wikipedia</span>
+          </a>
+
+          <a href="#youtube" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-rose text-on-card-rose flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Y</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">YouTube</span>
+          </a>
+
+          <a href="#github" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-mint text-on-card-mint flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">G</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">GitHub</span>
+          </a>
+
+          <a href="#reddit" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-peach text-on-card-peach flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">R</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Reddit</span>
+          </a>
+
+          <a href="#news" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-cyan text-on-card-cyan flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">N</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">News</span>
+          </a>
+
+          <a href="#mdn" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-purple text-on-card-purple flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">M</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">MDN</span>
+          </a>
+
+          <a href="#weather" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-card-blue text-on-card-blue flex items-center justify-center">
+              <span data-design-text-token="title-md" class="font-title text-title-md">W</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Weather</span>
+          </a>
+
+          <button type="button" class="flex flex-col items-center gap-gutter-xs text-center min-w-0">
+            <span class="w-12 h-12 rounded-md bg-light-surface-container-highest text-light-on-surface-variant flex items-center justify-center hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-md" aria-hidden="true">add</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Recently Visited -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="recently-visited-heading">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 id="recently-visited-heading" data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface-variant">Recently visited</h2>
+          <button type="button" class="text-light-primary hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">See all</span>
+          </button>
+        </div>
+
+        <div class="relative overflow-hidden rounded-lg">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-12 top-6 w-56 h-56 text-light-on-surface opacity-5 z-10">
+            <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+          </svg>
+
+          <ul class="w-full flex flex-col gap-gutter-2xs">
+            <li>
+              <a href="#github-recent" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container hover:bg-light-surface-container-high rounded-t-lg rounded-b-sm transition-colors duration-state-change ease-state-change">
+                <span class="w-10 h-10 rounded-full bg-card-mint text-on-card-mint flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">G</span>
+                </span>
+                <span class="flex-1 min-w-0 flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">GitHub</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">github.com</span>
+                </span>
+                <span class="material-symbols-outlined icon-md text-light-outline shrink-0" aria-hidden="true">north_west</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#mdn-recent" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container hover:bg-light-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+                <span class="w-10 h-10 rounded-full bg-card-rose text-on-card-rose flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">M</span>
+                </span>
+                <span class="flex-1 min-w-0 flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">MDN Web Docs</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">developer.mozilla.org</span>
+                </span>
+                <span class="material-symbols-outlined icon-md text-light-outline shrink-0" aria-hidden="true">north_west</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#authorize" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container hover:bg-light-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+                <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                  <span data-design-text-token="title-md" class="font-title text-title-md">A</span>
+                </span>
+                <span class="flex-1 min-w-0 flex flex-col">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Authorize — Bansify</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">accounts.bansify.com</span>
+                </span>
+                <span class="material-symbols-outlined icon-md text-light-outline shrink-0" aria-hidden="true">north_west</span>
+              </a>
+            </li>
+
+            <li>
+              <button type="button" class="w-full px-gutter-lg py-gutter-md bg-light-surface-container hover:bg-light-surface-container-high rounded-t-sm rounded-b-lg text-center transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">Show 495 more</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+
+</body></html>

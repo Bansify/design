@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bansify Pay — Checkout &amp; Payment</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Subtle Top-Right Scalloped Watermark -->
+    <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -top-8 -right-10 w-52 h-52 text-dark-on-surface opacity-5">
+      <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+    </svg>
+
+    <!-- Contextual Header -->
+    <header class="relative z-10 px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Bansify Pay" class="relative inline-flex items-center justify-center w-10 h-10 text-dark-on-surface hover:opacity-80 shrink-0 transition-opacity duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-dark-surface-container">
+            <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+          </svg>
+          <span class="material-symbols-outlined icon-md relative z-10" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface truncate">Complete plan</h1>
+      </div>
+
+      <span class="inline-flex items-center gap-gutter-2xs px-gutter-sm py-gutter-2xs rounded-full bg-card-mint text-on-card-mint shrink-0">
+        <span class="material-symbols-outlined icon-sm" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Secure</span>
+      </span>
+    </header>
+
+    <!-- Main Checkout Content -->
+    <main class="relative z-10 flex-1 px-page-margin pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Order Summary Card -->
+      <section aria-label="Order summary" class="rounded-xl bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="relative w-10 h-10 flex items-center justify-center shrink-0">
+              <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-peach">
+                <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+              </svg>
+              <span class="material-symbols-outlined icon-md text-on-card-peach relative z-10" aria-hidden="true">workspace_premium</span>
+            </div>
+            <div class="flex flex-col gap-gutter-2xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">3-Month Saver</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">100 GB Drive + Mail Plus + Browser Pro</p>
+            </div>
+          </div>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums shrink-0">₹49.00</span>
+        </div>
+
+        <div class="rounded-lg bg-dark-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Account</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface">pawan@bansify.com</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Next renewal</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface tabular-nums">Mar 7, 2027</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <input type="text" aria-label="Promo code" placeholder="Promo code (optional)" class="flex-1 rounded-full bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-xs text-body-sm text-dark-on-surface placeholder:text-dark-on-surface-variant focus:ring-dark-primary focus:border-dark-primary">
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-primary hover:bg-dark-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Apply</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Payment Methods Grouped List -->
+      <section aria-label="Payment methods" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Payment method</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">All Indian options</span>
+        </div>
+
+        <ul class="w-full flex flex-col gap-gutter-2xs">
+          <!-- Selected UPI -->
+          <li>
+            <button type="button" class="w-full text-left flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container border border-card-mint rounded-t-lg rounded-b-sm">
+              <span class="w-10 h-10 rounded-full bg-card-mint text-on-card-mint flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">qr_code_2</span>
+              </span>
+              <div class="min-w-0 flex-1 flex flex-col gap-gutter-2xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">UPI Autopay</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">pawan@okaxis • GPay / PhonePe</span>
+              </div>
+              <span class="material-symbols-outlined icon-md text-card-mint shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            </button>
+          </li>
+
+          <!-- Card -->
+          <li>
+            <button type="button" class="w-full text-left flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">credit_card</span>
+              </span>
+              <div class="min-w-0 flex-1 flex flex-col gap-gutter-2xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Debit / Credit Card</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">Visa •••• 4821</span>
+              </div>
+              <span class="material-symbols-outlined icon-md text-dark-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+          </li>
+
+          <!-- NetBanking -->
+          <li>
+            <button type="button" class="w-full text-left flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">account_balance</span>
+              </span>
+              <div class="min-w-0 flex-1 flex flex-col gap-gutter-2xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">NetBanking</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">SBI, HDFC, ICICI &amp; 40+ banks</span>
+              </div>
+              <span class="material-symbols-outlined icon-md text-dark-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+          </li>
+
+          <!-- Bansify Credits -->
+          <li>
+            <button type="button" class="w-full text-left flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-t-sm rounded-b-lg transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-peach text-on-card-peach flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">redeem</span>
+              </span>
+              <div class="min-w-0 flex-1 flex flex-col gap-gutter-2xs">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Bansify Credits</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">₹12.00 balance available</span>
+              </div>
+              <span class="material-symbols-outlined icon-md text-dark-on-surface-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Pay Dock -->
+    <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-dark-surface-container-low border-t border-dark-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-xs z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-card-peach text-on-card-peach hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Pay ₹49.00 with UPI</span>
+      </button>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-center">Cancel anytime in Bansify Pay • GST included</p>
+    </div>
+
+  </div>
+
+
+
+</body></html>

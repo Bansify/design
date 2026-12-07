@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appearance — Bansify (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Expressive Sub-Page Header (Dark Orion Look & feel style) -->
+    <header class="relative overflow-hidden bg-gradient-to-b from-dark-surface-container-high via-dark-surface-container-low to-dark-surface px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+      <svg class="pointer-events-none absolute -top-6 -right-10 w-52 h-52 text-card-purple opacity-10" viewBox="0 0 100 100" aria-hidden="true">
+        <path fill="currentColor" d="M50 4 C56 4 59 11 65 13 C71 15 78 11 82 16 C87 20 84 27 86 33 C88 39 96 42 96 48 C96 54 89 58 87 64 C85 70 89 77 84 82 C79 87 72 84 66 86 C60 88 57 96 50 96 C43 96 40 88 34 86 C28 84 21 87 16 82 C11 77 15 70 13 64 C11 58 4 54 4 48 C4 42 12 39 14 33 C16 27 13 20 18 16 C22 11 29 15 35 13 C41 11 44 4 50 4 Z"></path>
+      </svg>
+
+      <div class="relative flex items-center justify-between">
+        <button data-component-id="button-icon-back-hero" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Settings" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-highest text-dark-on-surface hover:bg-dark-surface-bright transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-highest text-card-purple">
+          <span id="theme-badge" data-design-text-token="label-md" class="font-label text-label-md">Dark • Lavender</span>
+        </span>
+      </div>
+
+      <div class="relative flex flex-col gap-gutter-sm pt-gutter-xs">
+        <div class="relative w-16 h-16 flex items-center justify-center">
+          <svg class="absolute inset-0 w-16 h-16 text-dark-surface-container-highest" viewBox="0 0 100 100" aria-hidden="true">
+            <path fill="currentColor" d="M50 4 C56 4 59 11 65 13 C71 15 78 11 82 16 C87 20 84 27 86 33 C88 39 96 42 96 48 C96 54 89 58 87 64 C85 70 89 77 84 82 C79 87 72 84 66 86 C60 88 57 96 50 96 C43 96 40 88 34 86 C28 84 21 87 16 82 C11 77 15 70 13 64 C11 58 4 54 4 48 C4 42 12 39 14 33 C16 27 13 20 18 16 C22 11 29 15 35 13 C41 11 44 4 50 4 Z"></path>
+          </svg>
+          <span class="material-symbols-outlined icon-lg text-card-purple relative" aria-hidden="true">palette</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-2xs">
+          <h1 data-component-id="typography-hero-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Appearance</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Theme, accent colors, font &amp; toolbar</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Theme Mode -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-theme">
+        <h2 id="section-theme" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary px-gutter-xs">Theme mode</h2>
+
+        <div class="grid grid-cols-3 items-stretch gap-gutter-sm" role="radiogroup" aria-label="Theme mode">
+          <button type="button" role="radio" aria-checked="true" data-theme-mode="Light" class="theme-mode-btn h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-xl bg-dark-primary text-dark-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">light_mode</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Light</span>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-theme-mode="Dark" class="theme-mode-btn h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-xl bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">dark_mode</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Dark</span>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-theme-mode="System" class="theme-mode-btn h-full flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-xl bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">contrast</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">System</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Accent Palette -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-accent">
+        <h2 id="section-accent" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary px-gutter-xs">Accent palette</h2>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-sm" role="radiogroup" aria-label="Accent palette">
+          <button type="button" role="radio" aria-checked="true" data-accent="Indigo" class="accent-btn h-full flex items-center gap-gutter-sm p-gutter-md rounded-xl bg-card-blue text-on-card-blue ring-2 ring-dark-primary text-left transition-all duration-state-change ease-state-change">
+            <span class="w-6 h-6 rounded-full bg-dark-primary shrink-0 flex items-center justify-center text-dark-on-primary">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">check</span>
+            </span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Indigo</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Default</span>
+            </div>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-accent="Lavender" class="accent-btn h-full flex items-center gap-gutter-sm p-gutter-md rounded-xl bg-card-purple text-on-card-purple text-left transition-all duration-state-change ease-state-change">
+            <span class="w-6 h-6 rounded-full bg-on-card-purple shrink-0 flex items-center justify-center text-card-purple"></span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Lavender</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Pastel</span>
+            </div>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-accent="Mint" class="accent-btn h-full flex items-center gap-gutter-sm p-gutter-md rounded-xl bg-card-mint text-on-card-mint text-left transition-all duration-state-change ease-state-change">
+            <span class="w-6 h-6 rounded-full bg-on-card-mint shrink-0 flex items-center justify-center text-card-mint"></span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Mint</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Fresh</span>
+            </div>
+          </button>
+
+          <button type="button" role="radio" aria-checked="false" data-accent="Rose" class="accent-btn h-full flex items-center gap-gutter-sm p-gutter-md rounded-xl bg-card-rose text-on-card-rose text-left transition-all duration-state-change ease-state-change">
+            <span class="w-6 h-6 rounded-full bg-on-card-rose shrink-0 flex items-center justify-center text-card-rose"></span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Rose</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Warm</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Layout & Toolbar -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-layout">
+        <h2 id="section-layout" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary px-gutter-xs">Layout &amp; typography</h2>
+
+        <div class="flex flex-col gap-gutter-2xs">
+          <!-- Address bar position -->
+          <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-t-xl rounded-b-sm bg-dark-surface-container">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">web_asset</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Address bar</span>
+                <span id="bar-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Top toolbar</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-2xs p-gutter-2xs rounded-full bg-dark-surface-container-highest shrink-0">
+              <button type="button" data-bar="Top" class="bar-btn px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Top</span>
+              </button>
+              <button type="button" data-bar="Bottom" class="bar-btn px-gutter-sm py-gutter-xs rounded-full text-dark-on-surface-variant">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Bottom</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Material You surfaces -->
+          <button type="button" role="switch" aria-checked="true" class="appearance-switch w-full flex items-center justify-between gap-gutter-md p-gutter-md rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">auto_awesome</span>
+              </span>
+              <span class="flex flex-col min-w-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Expressive pastel cards</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Soft tinted Bento tiles</span>
+              </span>
+            </span>
+            <span class="switch-track w-12 h-7 rounded-full bg-dark-primary p-gutter-xs flex items-center justify-end shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="switch-thumb w-5 h-5 rounded-full bg-dark-on-primary"></span>
+            </span>
+          </button>
+
+          <!-- Compact tab strip -->
+          <button type="button" role="switch" aria-checked="false" class="appearance-switch w-full flex items-center justify-between gap-gutter-md p-gutter-md rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-10 h-10 rounded-full bg-card-cyan text-on-card-cyan flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">view_compact</span>
+              </span>
+              <span class="flex flex-col min-w-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Compact density</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Fit more rows per screen</span>
+              </span>
+            </span>
+            <span class="switch-track w-12 h-7 rounded-full bg-dark-surface-container-highest p-gutter-xs flex items-center justify-start shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="switch-thumb w-5 h-5 rounded-full bg-dark-on-surface-variant"></span>
+            </span>
+          </button>
+
+          <!-- Typography scale -->
+          <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-t-sm rounded-b-xl bg-dark-surface-container">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-10 h-10 rounded-full bg-card-peach text-on-card-peach flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">text_fields</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Font size</span>
+                <span id="font-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Space Grotesk • 100%</span>
+              </div>
+            </div>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-card-peach text-on-card-peach shrink-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Default</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var badge = document.getElementById('theme-badge');
+      var activeMode = 'Light';
+      var activeAccent = 'Indigo';
+
+      function syncBadge() {
+        if (badge) badge.textContent = activeMode + ' • ' + activeAccent;
+      }
+
+      var modeBtns = document.querySelectorAll('.theme-mode-btn');
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeMode = btn.getAttribute('data-theme-mode');
+          modeBtns.forEach(function (other) {
+            var isSel = other === btn;
+            other.setAttribute('aria-checked', isSel ? 'true' : 'false');
+            if (isSel) {
+              other.classList.add('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.remove('bg-dark-surface-container', 'text-dark-on-surface', 'hover:bg-dark-surface-container-high');
+            } else {
+              other.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.add('bg-dark-surface-container', 'text-dark-on-surface', 'hover:bg-dark-surface-container-high');
+            }
+          });
+          syncBadge();
+        });
+      });
+
+      var accentBtns = document.querySelectorAll('.accent-btn');
+      accentBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeAccent = btn.getAttribute('data-accent');
+          accentBtns.forEach(function (other) {
+            var isSel = other === btn;
+            other.setAttribute('aria-checked', isSel ? 'true' : 'false');
+            var dot = other.firstElementChild;
+            if (isSel) {
+              other.classList.add('ring-2', 'ring-dark-primary');
+              dot.innerHTML = '<span class="material-symbols-outlined icon-sm" aria-hidden="true">check</span>';
+            } else {
+              other.classList.remove('ring-2', 'ring-dark-primary');
+              dot.innerHTML = '';
+            }
+          });
+          syncBadge();
+        });
+      });
+
+      var barBtns = document.querySelectorAll('.bar-btn');
+      var barDesc = document.getElementById('bar-desc');
+      barBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var pos = btn.getAttribute('data-bar');
+          if (barDesc) barDesc.textContent = pos + ' toolbar';
+          barBtns.forEach(function (other) {
+            if (other === btn) {
+              other.classList.add('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.remove('text-dark-on-surface-variant');
+            } else {
+              other.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.add('text-dark-on-surface-variant');
+            }
+          });
+        });
+      });
+
+      var switches = document.querySelectorAll('.appearance-switch');
+      switches.forEach(function (sw) {
+        sw.addEventListener('click', function () {
+          var next = sw.getAttribute('aria-checked') !== 'true';
+          sw.setAttribute('aria-checked', next ? 'true' : 'false');
+          var track = sw.querySelector('.switch-track');
+          var thumb = sw.querySelector('.switch-thumb');
+          if (next) {
+            track.classList.add('bg-dark-primary', 'justify-end');
+            track.classList.remove('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.add('bg-dark-on-primary');
+            thumb.classList.remove('bg-dark-on-surface-variant');
+          } else {
+            track.classList.remove('bg-dark-primary', 'justify-end');
+            track.classList.add('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.remove('bg-dark-on-primary');
+            thumb.classList.add('bg-dark-on-surface-variant');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

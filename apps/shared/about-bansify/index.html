@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Bansify — Bansify</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Settings" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+        </button>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">About Bansify</h1>
+      </div>
+
+      <button id="copy-info-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container hover:bg-light-surface-container-high text-light-on-surface transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-sm" aria-hidden="true">content_copy</span>
+        <span id="copy-info-label" data-design-text-token="label-md" class="font-label text-label-md">Copy</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-section">
+
+      <!-- Orion-style Hero Identity Card (Soft Blue-Purple Pastel) -->
+      <section class="relative overflow-hidden rounded-xl bg-gradient-to-br from-card-blue to-card-purple text-on-card-blue p-gutter-xl flex flex-col gap-gutter-md">
+        <svg class="pointer-events-none absolute -bottom-10 -right-8 w-44 h-44 text-on-card-blue opacity-10" viewBox="0 0 100 100" aria-hidden="true">
+          <path fill="currentColor" d="M50 4 C64 4 70 15 82 22 C94 29 96 42 93 56 C90 70 84 85 70 91 C56 97 42 92 28 87 C14 82 6 70 5 55 C4 40 12 27 23 17 C34 7 36 4 50 4 Z"></path>
+        </svg>
+
+        <div class="relative flex items-center justify-between">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider">Bansify Browser</span>
+          <span class="px-gutter-sm py-gutter-2xs rounded-full bg-light-on-surface text-light-surface">
+            <span data-design-text-token="label-md" class="font-label text-label-md">v1.0.175</span>
+          </span>
+        </div>
+
+        <div class="relative flex items-center gap-gutter-lg">
+          <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile">B</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md">Bansify Mobile</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Up to date • Build 175</span>
+          </div>
+        </div>
+
+        <div class="relative flex items-center justify-between pt-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">com.bansify.browser</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Fast &amp; Private</span>
+        </div>
+      </section>
+
+      <!-- 2x2 Pastel Stat Cards (Orion Pilot Style) -->
+      <section class="grid grid-cols-2 items-stretch gap-gutter-md" aria-label="Browser specifications">
+        <div class="h-full rounded-xl bg-card-rose text-on-card-rose p-gutter-lg flex items-center gap-gutter-md">
+          <span class="w-10 h-10 rounded-full bg-on-card-rose/10 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">deployed_code</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md tabular-nums">1.0.175</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">App version</span>
+          </div>
+        </div>
+
+        <div class="h-full rounded-xl bg-card-mint text-on-card-mint p-gutter-lg flex items-center gap-gutter-md">
+          <span class="w-10 h-10 rounded-full bg-on-card-mint/10 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">language</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md tabular-nums">158.0</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">WebView</span>
+          </div>
+        </div>
+
+        <div class="h-full rounded-xl bg-card-peach text-on-card-peach p-gutter-lg flex items-center gap-gutter-md">
+          <span class="w-10 h-10 rounded-full bg-on-card-peach/10 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">smartphone</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Android 11</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Redmi Note 8 Pro</span>
+          </div>
+        </div>
+
+        <div class="h-full rounded-xl bg-card-purple text-on-card-purple p-gutter-lg flex items-center gap-gutter-md">
+          <span class="w-10 h-10 rounded-full bg-on-card-purple/10 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">database</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Room</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Sync storage</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Diagnostics List -->
+      <section class="flex flex-col gap-gutter-sm pb-gutter-xl" aria-labelledby="section-build">
+        <h2 id="section-build" data-design-text-token="label-lg" class="font-headline text-label-lg text-light-primary px-gutter-xs">Build &amp; environment</h2>
+
+        <ul class="w-full flex flex-col gap-gutter-2xs">
+          <li class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container rounded-t-lg rounded-b-sm">
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Application version</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Bansify Browser 1.0.175 (175)</span>
+            </span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container rounded-sm">
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Package name</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">com.bansify.browser</span>
+            </span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container rounded-sm">
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">WebView engine</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">com.google.android.webview (158.0.8127.92)</span>
+            </span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container rounded-sm">
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Operating system</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Android 11; Redmi Note 8 Pro</span>
+            </span>
+          </li>
+
+          <li class="flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container rounded-t-sm rounded-b-lg">
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Account &amp; sync storage</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Room SQLite + DataStore Preferences</span>
+            </span>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('copy-info-btn');
+      var label = document.getElementById('copy-info-label');
+      if (btn && label) {
+        btn.addEventListener('click', function () {
+          label.textContent = 'Copied';
+          setTimeout(function () {
+            label.textContent = 'Copy';
+          }, 1500);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

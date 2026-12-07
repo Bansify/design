@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bansify Mail — Email Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Top Bar -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to inbox" class="relative inline-flex items-center justify-center w-11 h-11 text-dark-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+        <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-dark-surface-container">
+          <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+        </svg>
+        <span class="material-symbols-outlined icon-md relative z-10" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" aria-label="Star message" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">star_border</span>
+        </button>
+        <button type="button" aria-label="Mark as unread" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">mark_email_unread</span>
+        </button>
+        <button type="button" aria-label="Delete message" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container text-card-rose hover:opacity-80 transition-opacity duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">delete</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Email Content -->
+    <main class="flex-1 px-page-margin pt-gutter-sm pb-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Subject & Sender Card -->
+      <section class="flex flex-col gap-gutter-md">
+        <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface text-balance">The NSA just told Big Tech to catch up with us</h1>
+
+        <div class="rounded-xl bg-dark-surface-container p-gutter-md flex items-center gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md">I</span>
+          </span>
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Internxt</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant shrink-0 tabular-nums">4:42 pm</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">hello@internxt.com • To: pawan@bansify.com</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-card-mint tabular-nums">6 Dec 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Readable Email Body Card -->
+      <article class="rounded-xl bg-light-surface-bright text-light-on-surface p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col items-center gap-gutter-md text-center">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tracking-widest">INTERNXT</span>
+
+          <!-- Clean Vector Security Banner -->
+          <div class="w-full rounded-lg bg-card-blue/40 p-gutter-xl flex items-center justify-center">
+            <div class="relative w-24 h-24 flex items-center justify-center">
+              <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-card-blue">
+                <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+              </svg>
+              <span class="material-symbols-outlined text-on-card-blue relative z-10" style="font-size: 40px;" aria-hidden="true">verified_user</span>
+            </div>
+          </div>
+
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">Two warnings in one week. One cloud that was already listening</h2>
+        </div>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          In the last few days, two of the loudest voices in tech infrastructure said the same thing. The NSA urged organizations to adopt zero-knowledge, post-quantum encryption before legacy cloud providers fall behind.
+        </p>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Every file you store is encrypted locally on your device before it ever leaves your browser, keeping your private data yours alone.
+        </p>
+      </article>
+
+    </main>
+
+    <!-- Bottom Reply / Forward Pill Bar -->
+    <footer class="px-page-margin pb-gutter-lg pt-gutter-sm flex items-center gap-gutter-sm">
+      <button type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-card-mint text-on-card-mint hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-md" aria-hidden="true">reply</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Reply</span>
+      </button>
+
+      <button type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-md" aria-hidden="true">forward</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

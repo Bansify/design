@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — Bansify</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container dark:selection:bg-dark-primary-container selection:text-light-on-primary-container dark:selection:text-dark-on-primary-container">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-light-surface dark:bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky App Bar + Search -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface px-page-margin pt-gutter-md pb-gutter-md flex flex-col gap-gutter-md border-b border-light-outline-variant/30 dark:border-dark-outline-variant/25">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          </button>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Settings</h1>
+        </div>
+
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon-help" data-component-type="button" data-component-variant="icon" type="button" aria-label="Help and feedback" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">help</span>
+        </button>
+      </div>
+
+      <!-- COMPONENT: searchbar-standard -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="w-full flex items-center gap-gutter-md rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant/40 dark:border-dark-outline-variant/35 px-gutter-lg py-gutter-sm focus-within:ring-2 focus-within:ring-light-primary dark:focus-within:ring-dark-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-md text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true">search</span>
+        <input id="settings-search" type="search" aria-label="Search settings" placeholder="Search settings, privacy, theme..." class="w-full bg-transparent border-0 p-0 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-0">
+        <button id="clear-search" type="button" aria-label="Clear search" class="hidden items-center justify-center w-6 h-6 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+        </button>
+      </form>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Section 1: You and Bansify (Hero Account Card + Services Dock) -->
+      <section class="settings-section flex flex-col gap-gutter-sm" aria-labelledby="section-account">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <!-- COMPONENT: typography-label -->
+          <h2 id="section-account" data-component-id="typography-label-account" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary">You and Bansify</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-2xs">
+          <!-- Hero Account Card -->
+          <div class="setting-item rounded-t-xl rounded-b-sm bg-gradient-to-br from-light-surface-container-high to-light-surface-container dark:from-dark-surface-container-high dark:to-dark-surface-container border border-light-outline-variant/40 dark:border-dark-outline-variant/35 p-gutter-lg flex items-center gap-gutter-md" data-keywords="sign in account sync bookmarks history shortcuts">
+            <div class="w-12 h-12 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container ring-2 ring-light-primary/30 dark:ring-dark-primary/30 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-xl" aria-hidden="true">account_circle</span>
+            </div>
+            <div class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Sign in to Bansify</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Sync bookmarks, history &amp; shortcuts</span>
+            </div>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="shrink-0 inline-flex items-center justify-center rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container px-gutter-lg py-gutter-sm hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign in</span>
+            </button>
+          </div>
+
+          <!-- Bansify Services Row -->
+          <button type="button" data-keywords="bansify services cloud sync personalization" class="setting-item w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+            <span class="w-9 h-9 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+              <span data-design-text-token="title-md" class="font-headline text-title-md">B</span>
+            </span>
+            <span class="flex-1 min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Bansify services</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Cloud sync, suggestions &amp; personalization</span>
+            </span>
+            <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 2: Basics (Bento Quick-Controls + List) -->
+      <section class="settings-section flex flex-col gap-gutter-sm" aria-labelledby="section-basics">
+        <!-- COMPONENT: typography-label -->
+        <h2 id="section-basics" data-component-id="typography-label-basics" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary px-gutter-xs">Basics</h2>
+
+        <!-- 2-Column Bento Quick Tiles for Address bar & Homepage -->
+        <div class="grid grid-cols-2 items-stretch gap-gutter-sm">
+          <!-- Address bar interactive tile -->
+          <button id="address-bar-tile" type="button" data-keywords="address bar top bottom omnibox" class="setting-item h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 text-left transition-colors duration-state-change ease-state-change">
+            <div class="w-full flex items-center justify-between gap-gutter-sm">
+              <span class="w-9 h-9 rounded-lg bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">web_asset</span>
+              </span>
+              <span id="address-bar-pill" data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-2xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary">Top</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Address bar</span>
+              <span id="address-bar-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tap to switch</span>
+            </div>
+          </button>
+
+          <!-- Homepage interactive toggle tile -->
+          <button id="homepage-tile" type="button" role="switch" aria-checked="true" data-keywords="homepage start page on off" class="setting-item h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-xl bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 text-left transition-colors duration-state-change ease-state-change">
+            <div class="w-full flex items-center justify-between gap-gutter-sm">
+              <span class="w-9 h-9 rounded-lg bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">home</span>
+              </span>
+              <!-- Switch visual -->
+              <span id="homepage-switch-track" class="w-11 h-6 rounded-full bg-light-primary-container dark:bg-dark-primary-container p-gutter-xs flex items-center justify-end transition-colors duration-state-change ease-state-change">
+                <span class="w-4 h-4 rounded-full bg-light-on-primary-container dark:bg-dark-on-primary-container"></span>
+              </span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Homepage</span>
+              <span id="homepage-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary dark:text-dark-primary">On</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Remaining Basics rows: Search engine & Default browser -->
+        <ul data-component-id="list-group-basics" data-component-type="list" data-component-variant="with-leading-icon" class="w-full flex flex-col gap-gutter-2xs">
+          <li class="setting-item" data-keywords="search engine google duckduckgo bing">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-xl rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">search</span>
+              </span>
+              <span class="flex-1 min-w-0 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Search engine</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Google</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="default browser app">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">open_in_browser</span>
+              </span>
+              <span class="flex-1 min-w-0 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Default browser</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Set as default</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section 3: Privacy & safety (Safety Check Banner + Privacy List) -->
+      <section class="settings-section flex flex-col gap-gutter-sm" aria-labelledby="section-privacy">
+        <!-- COMPONENT: typography-label -->
+        <h2 id="section-privacy" data-component-id="typography-label-privacy" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary px-gutter-xs">Privacy &amp; safety</h2>
+
+        <!-- Safety check featured banner -->
+        <div class="setting-item rounded-xl bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant/40 dark:border-dark-outline-variant/35 p-gutter-lg flex items-center justify-between gap-gutter-md" data-keywords="safety check passwords updates protection">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-10 h-10 rounded-full bg-success/15 text-success flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-lg" aria-hidden="true">verified_user</span>
+            </span>
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Safety check</span>
+                <span class="inline-block w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+              </div>
+              <span id="safety-status" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Protected • No issues found</span>
+            </div>
+          </div>
+          <button id="safety-check-btn" type="button" class="shrink-0 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest hover:bg-light-primary-container dark:hover:bg-dark-primary-container hover:text-light-on-primary-container dark:hover:text-dark-on-primary-container text-light-on-surface dark:text-dark-on-surface px-gutter-md py-gutter-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Check</span>
+          </button>
+        </div>
+
+        <ul data-component-id="list-group-privacy" data-component-type="list" data-component-variant="with-leading-icon" class="w-full flex flex-col gap-gutter-2xs">
+          <li class="setting-item" data-keywords="privacy security clear data safe browsing https">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-xl rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">lock</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Privacy and security</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Clear browsing data, HTTPS-First</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="blocking permissions adblock trackers popups">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">block</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Blocking &amp; permissions</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Trackers, pop-ups &amp; site access</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section 4: Appearance & notifications -->
+      <section class="settings-section flex flex-col gap-gutter-sm" aria-labelledby="section-appearance">
+        <!-- COMPONENT: typography-label -->
+        <h2 id="section-appearance" data-component-id="typography-label-appearance" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary px-gutter-xs">Appearance &amp; notifications</h2>
+
+        <ul data-component-id="list-group-appearance" data-component-type="list" data-component-variant="with-leading-icon" class="w-full flex flex-col gap-gutter-2xs">
+          <li class="setting-item" data-keywords="appearance theme dark light toolbar">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-xl rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">palette</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Appearance</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Dark theme, layout &amp; toolbar</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="accessibility text scaling zoom reader">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">accessibility_new</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Accessibility</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="notifications alerts downloads sites">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">notifications</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Notifications</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section 5: Content & downloads -->
+      <section class="settings-section flex flex-col gap-gutter-sm" aria-labelledby="section-content">
+        <!-- COMPONENT: typography-label -->
+        <h2 id="section-content" data-component-id="typography-label-content" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary px-gutter-xs">Content &amp; downloads</h2>
+
+        <ul data-component-id="list-group-content" data-component-type="list" data-component-variant="with-leading-icon" class="w-full flex flex-col gap-gutter-2xs">
+          <li class="setting-item" data-keywords="site settings cookies location camera javascript">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-xl rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">tune</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Site settings</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Cookies, camera, location &amp; JavaScript</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="languages translate english hindi">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">translate</span>
+              </span>
+              <span class="flex-1 min-w-0 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Languages</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">English (India)</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="downloads files storage folder">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">download</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Downloads</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Ask where to save files</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section 6: Advanced -->
+      <section class="settings-section flex flex-col gap-gutter-sm pb-gutter-xl" aria-labelledby="section-advanced">
+        <!-- COMPONENT: typography-label -->
+        <h2 id="section-advanced" data-component-id="typography-label-advanced" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary px-gutter-xs">Advanced</h2>
+
+        <ul data-component-id="list-group-advanced" data-component-type="list" data-component-variant="with-leading-icon" class="w-full flex flex-col gap-gutter-2xs">
+          <li class="setting-item" data-keywords="developer options inspect pages console source site data">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-xl rounded-b-sm text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-tertiary dark:text-dark-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">code</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Developer options</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Inspect pages, console, source, and site data</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+
+          <li class="setting-item" data-keywords="about bansify version info">
+            <button type="button" class="w-full flex items-center gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container dark:bg-dark-surface-container hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high border border-light-outline-variant/30 dark:border-dark-outline-variant/25 rounded-t-sm rounded-b-xl text-left transition-colors duration-state-change ease-state-change">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined icon-md" aria-hidden="true">info</span>
+              </span>
+              <span class="flex-1 min-w-0 flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">About Bansify</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">v132.0.6834</span>
+              </span>
+              <span class="material-symbols-outlined icon-md text-light-outline dark:text-dark-outline shrink-0" aria-hidden="true">chevron_right</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Empty Search State -->
+      <div id="empty-search" class="hidden flex-col items-center justify-center text-center py-gutter-xl gap-gutter-sm">
+        <span class="w-12 h-12 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant flex items-center justify-center">
+          <span class="material-symbols-outlined icon-lg" aria-hidden="true">search_off</span>
+        </span>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">No matching settings</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Try another keyword like &#34;privacy&#34;, &#34;search&#34;, or &#34;theme&#34;.</p>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Search filter
+      var searchInput = document.getElementById('settings-search');
+      var clearBtn = document.getElementById('clear-search');
+      var sections = document.querySelectorAll('.settings-section');
+      var emptyState = document.getElementById('empty-search');
+
+      function filterSettings() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        if (query.length > 0) {
+          clearBtn.classList.remove('hidden');
+          clearBtn.classList.add('inline-flex');
+        } else {
+          clearBtn.classList.add('hidden');
+          clearBtn.classList.remove('inline-flex');
+        }
+
+        var totalVisible = 0;
+        sections.forEach(function (section) {
+          var items = section.querySelectorAll('.setting-item');
+          var visibleInSection = 0;
+          items.forEach(function (item) {
+            var text = (item.textContent || '').toLowerCase();
+            var keywords = (item.getAttribute('data-keywords') || '').toLowerCase();
+            var match = !query || text.indexOf(query) !== -1 || keywords.indexOf(query) !== -1;
+            item.style.display = match ? '' : 'none';
+            if (match) {
+              visibleInSection++;
+              totalVisible++;
+            }
+          });
+          section.style.display = visibleInSection > 0 ? '' : 'none';
+        });
+
+        if (totalVisible === 0) {
+          emptyState.classList.remove('hidden');
+          emptyState.classList.add('flex');
+        } else {
+          emptyState.classList.add('hidden');
+          emptyState.classList.remove('flex');
+        }
+      }
+
+      if (searchInput) searchInput.addEventListener('input', filterSettings);
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          filterSettings();
+          searchInput.focus();
+        });
+      }
+
+      // Address bar Top / Bottom toggle
+      var addrBtn = document.getElementById('address-bar-tile');
+      var addrPill = document.getElementById('address-bar-pill');
+      if (addrBtn && addrPill) {
+        addrBtn.addEventListener('click', function () {
+          addrPill.textContent = addrPill.textContent === 'Top' ? 'Bottom' : 'Top';
+        });
+      }
+
+      // Homepage On / Off toggle
+      var homeBtn = document.getElementById('homepage-tile');
+      var homeTrack = document.getElementById('homepage-switch-track');
+      var homeStatus = document.getElementById('homepage-status');
+      if (homeBtn && homeTrack && homeStatus) {
+        homeBtn.addEventListener('click', function () {
+          var isOn = homeBtn.getAttribute('aria-checked') === 'true';
+          var next = !isOn;
+          homeBtn.setAttribute('aria-checked', next ? 'true' : 'false');
+          homeStatus.textContent = next ? 'On' : 'Off';
+          if (next) {
+            homeTrack.classList.add('bg-light-primary-container', 'dark:bg-dark-primary-container', 'justify-end');
+            homeTrack.classList.remove('bg-light-surface-container-highest', 'dark:bg-dark-surface-container-highest', 'justify-start');
+          } else {
+            homeTrack.classList.remove('bg-light-primary-container', 'dark:bg-dark-primary-container', 'justify-end');
+            homeTrack.classList.add('bg-light-surface-container-highest', 'dark:bg-dark-surface-container-highest', 'justify-start');
+          }
+        });
+      }
+
+      // Safety check quick trigger
+      var safetyBtn = document.getElementById('safety-check-btn');
+      var safetyStatus = document.getElementById('safety-status');
+      if (safetyBtn && safetyStatus) {
+        safetyBtn.addEventListener('click', function () {
+          safetyStatus.textContent = 'Checking browser & passwords...';
+          setTimeout(function () {
+            safetyStatus.textContent = 'Verified just now • No issues found';
+          }, 700);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

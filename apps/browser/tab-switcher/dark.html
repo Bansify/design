@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tab Switcher — Bansify (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Browser" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <div class="flex items-baseline gap-gutter-sm">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Tabs</h1>
+            <span id="tabs-count" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary tabular-nums">15 open</span>
+          </div>
+        </div>
+
+        <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">add</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">New tab</span>
+        </button>
+      </div>
+
+      <!-- Tab Mode Segmented Pills -->
+      <div class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-full bg-dark-surface-container" role="tablist" aria-label="Tab spaces">
+        <button type="button" role="tab" aria-selected="true" data-tab-space="normal" class="space-tab py-gutter-sm px-gutter-sm rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">tab</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Normal</span>
+        </button>
+
+        <button type="button" role="tab" aria-selected="false" data-tab-space="incognito" class="space-tab py-gutter-sm px-gutter-sm rounded-full text-dark-on-surface-variant hover:text-dark-on-surface flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">visibility_off</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Incognito</span>
+        </button>
+
+        <button type="button" role="tab" aria-selected="false" data-tab-space="groups" class="space-tab py-gutter-sm px-gutter-sm rounded-full text-dark-on-surface-variant hover:text-dark-on-surface flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">grid_view</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Groups</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Tab Grid -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Normal Tabs Panel -->
+      <div id="panel-normal" class="grid grid-cols-2 items-stretch gap-gutter-md">
+
+        <!-- Active Tab Card -->
+        <article class="tab-card h-full rounded-xl bg-card-blue text-on-card-blue ring-2 ring-dark-primary p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">G</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">Google</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-blue/10 hover:bg-on-card-blue/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">pw parents app</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">google.com/search</span>
+            </div>
+            <span class="self-start px-gutter-sm py-gutter-2xs rounded-full bg-card-blue text-on-card-blue">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Active</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- Tab 2 -->
+        <article class="tab-card h-full rounded-xl bg-card-purple text-on-card-purple p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-on-card-purple/15 flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">B</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">Bansify</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-purple/10 hover:bg-on-card-purple/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Authorize Sync</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">accounts.bansify.com</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">2m ago</span>
+          </div>
+        </article>
+
+        <!-- Tab 3 -->
+        <article class="tab-card h-full rounded-xl bg-card-cyan text-on-card-cyan p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-on-card-cyan/15 flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">G</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">GitHub</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-cyan/10 hover:bg-on-card-cyan/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">bansify-browser</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">github.com</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">14m ago</span>
+          </div>
+        </article>
+
+        <!-- Tab 4 -->
+        <article class="tab-card h-full rounded-xl bg-card-peach text-on-card-peach p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-on-card-peach/15 flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">M</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">MDN Docs</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-peach/10 hover:bg-on-card-peach/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">CSS Grid Guide</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">developer.mozilla.org</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">1h ago</span>
+          </div>
+        </article>
+
+        <!-- Tab 5 -->
+        <article class="tab-card h-full rounded-xl bg-card-mint text-on-card-mint p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-on-card-mint/15 flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">R</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">Reddit</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-mint/10 hover:bg-on-card-mint/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">r/androiddev</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">reddit.com</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">3h ago</span>
+          </div>
+        </article>
+
+        <!-- Tab 6 -->
+        <article class="tab-card h-full rounded-xl bg-card-rose text-on-card-rose p-gutter-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="w-6 h-6 rounded-full bg-on-card-rose/15 flex items-center justify-center shrink-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md">M</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md truncate">Material 3</span>
+            </div>
+            <button type="button" aria-label="Close tab" class="close-tab w-6 h-6 rounded-full bg-on-card-rose/10 hover:bg-on-card-rose/20 flex items-center justify-center shrink-0 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <div class="flex-1 min-h-32 rounded-lg bg-dark-surface-container-lowest p-gutter-sm flex flex-col justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Expressive UI</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">m3.material.io</span>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Yesterday</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Incognito Empty State (hidden by default) -->
+      <div id="panel-incognito" class="hidden rounded-xl bg-card-purple text-on-card-purple p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+        <span class="w-12 h-12 rounded-full bg-on-card-purple/10 flex items-center justify-center">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">visibility_off</span>
+        </span>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md">Incognito is private</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md max-w-prose">Pages you open here will not appear in browser history or search suggestions.</p>
+        <button type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Incognito tab</span>
+        </button>
+      </div>
+
+      <!-- Tab Groups Panel (hidden by default) -->
+      <div id="panel-groups" class="hidden flex flex-col gap-gutter-sm">
+        <div class="rounded-xl bg-card-blue text-on-card-blue p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Android Dev</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">4 tabs • GitHub, MDN, Kotlin</span>
+          </div>
+          <span class="px-gutter-sm py-gutter-2xs rounded-full bg-on-card-blue/10">
+            <span data-design-text-token="label-md" class="font-label text-label-md">4</span>
+          </span>
+        </div>
+
+        <div class="rounded-xl bg-card-mint text-on-card-mint p-gutter-md flex items-center justify-between">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Study Portal</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">3 tabs • PW Parents, Docs</span>
+          </div>
+          <span class="px-gutter-sm py-gutter-2xs rounded-full bg-on-card-mint/10">
+            <span data-design-text-token="label-md" class="font-label text-label-md">3</span>
+          </span>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom Action Bar -->
+    <footer class="px-page-margin pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <button type="button" class="flex-1 py-gutter-md rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high flex items-center justify-center gap-gutter-xs transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-sm" aria-hidden="true">done_all</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Select tabs</span>
+      </button>
+      <button type="button" class="flex-1 py-gutter-md rounded-full bg-card-rose text-on-card-rose hover:opacity-90 flex items-center justify-center gap-gutter-xs transition-opacity duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-sm" aria-hidden="true">close</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Close all</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var spaceTabs = document.querySelectorAll('.space-tab');
+      var panels = {
+        normal: document.getElementById('panel-normal'),
+        incognito: document.getElementById('panel-incognito'),
+        groups: document.getElementById('panel-groups')
+      };
+
+      spaceTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-tab-space');
+          spaceTabs.forEach(function (other) {
+            var isSel = other === tab;
+            other.setAttribute('aria-selected', isSel ? 'true' : 'false');
+            if (isSel) {
+              other.classList.add('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.remove('text-dark-on-surface-variant');
+            } else {
+              other.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.add('text-dark-on-surface-variant');
+            }
+          });
+          Object.keys(panels).forEach(function (k) {
+            if (panels[k]) {
+              if (k === key) panels[k].classList.remove('hidden');
+              else panels[k].classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var closeBtns = document.querySelectorAll('.close-tab');
+      var countEl = document.getElementById('tabs-count');
+      var total = 15;
+      closeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('.tab-card');
+          if (card) {
+            card.remove();
+            total = Math.max(0, total - 1);
+            if (countEl) countEl.textContent = total + ' open';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

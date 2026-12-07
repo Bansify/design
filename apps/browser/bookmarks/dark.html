@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarks — Bansify (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-icon-back" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Browser" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Bookmarks</h1>
+        </div>
+
+        <button type="button" aria-label="New folder" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-sm" aria-hidden="true">create_new_folder</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">New folder</span>
+        </button>
+      </div>
+
+      <!-- Search Pill -->
+      <div data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" class="relative flex items-center w-full h-12 rounded-full bg-dark-surface-container px-gutter-lg gap-gutter-sm focus-within:ring-2 focus-within:ring-dark-primary transition-all duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-md text-dark-primary shrink-0" aria-hidden="true">search</span>
+        <input id="bookmark-search" type="search" placeholder="Search bookmarks..." aria-label="Search bookmarks" data-design-text-token="body-md" class="w-full bg-transparent border-0 focus:ring-0 p-0 font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant">
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-xs overflow-x-auto" role="tablist" aria-label="Bookmark folders">
+        <button type="button" role="tab" aria-selected="true" data-folder="all" class="folder-chip px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">All 24</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-folder="dev" class="folder-chip px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Dev</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-folder="study" class="folder-chip px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Study</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-folder="reading" class="folder-chip px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Reading list</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-section">
+
+      <!-- Folders Bento Grid -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-folders">
+        <h2 id="section-folders" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary px-gutter-xs">Folders</h2>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-md">
+          <button type="button" class="h-full rounded-xl bg-card-purple text-on-card-purple p-gutter-md flex flex-col justify-between gap-gutter-sm text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <div class="flex items-center justify-between w-full">
+              <span class="w-9 h-9 rounded-full bg-on-card-purple/10 flex items-center justify-center">
+                <span class="material-symbols-outlined icon-sm" aria-hidden="true">code</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">12</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Dev &amp; Android</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Docs, GitHub, M3</span>
+            </div>
+          </button>
+
+          <button type="button" class="h-full rounded-xl bg-card-mint text-on-card-mint p-gutter-md flex flex-col justify-between gap-gutter-sm text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <div class="flex items-center justify-between w-full">
+              <span class="w-9 h-9 rounded-full bg-on-card-mint/10 flex items-center justify-center">
+                <span class="material-symbols-outlined icon-sm" aria-hidden="true">school</span>
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">6</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Study Portal</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">PW Parents, Notes</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Saved Bookmarks List -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="section-saved">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 id="section-saved" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary">Saved pages</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Mobile bookmarks</span>
+        </div>
+
+        <ul id="bookmarks-list" class="flex flex-col gap-gutter-2xs">
+          <li class="bookmark-item" data-folder="dev" data-search="github bansify browser repo">
+            <a href="#github" class="w-full flex items-center gap-gutter-md p-gutter-md rounded-t-xl rounded-b-sm bg-dark-surface-container hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">G</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">GitHub — bansify-browser</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">github.com/bansify</span>
+              </span>
+              <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">more_vert</span>
+            </a>
+          </li>
+
+          <li class="bookmark-item" data-folder="study" data-search="pw parents app web google">
+            <a href="#pw" class="w-full flex items-center gap-gutter-md p-gutter-md rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-mint text-on-card-mint flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">P</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">PW Parents App Web</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">pw.live/parents</span>
+              </span>
+              <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">more_vert</span>
+            </a>
+          </li>
+
+          <li class="bookmark-item" data-folder="dev" data-search="material 3 expressive guidelines">
+            <a href="#m3" class="w-full flex items-center gap-gutter-md p-gutter-md rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-rose text-on-card-rose flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">M</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Material Design 3</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">m3.material.io</span>
+              </span>
+              <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">more_vert</span>
+            </a>
+          </li>
+
+          <li class="bookmark-item" data-folder="reading" data-search="mdn web docs css grid">
+            <a href="#mdn" class="w-full flex items-center gap-gutter-md p-gutter-md rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-cyan text-on-card-cyan flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">M</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">MDN Web Docs</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">developer.mozilla.org</span>
+              </span>
+              <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">more_vert</span>
+            </a>
+          </li>
+
+          <li class="bookmark-item" data-folder="reading" data-search="bansify accounts sync">
+            <a href="#bansify" class="w-full flex items-center gap-gutter-md p-gutter-md rounded-t-sm rounded-b-xl bg-dark-surface-container hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">B</span>
+              </span>
+              <span class="flex-1 min-w-0 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface truncate">Bansify Account Portal</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant truncate">accounts.bansify.com</span>
+              </span>
+              <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">more_vert</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.folder-chip');
+      var items = document.querySelectorAll('.bookmark-item');
+      var searchInput = document.getElementById('bookmark-search');
+      var activeFolder = 'all';
+
+      function filterBookmarks() {
+        var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        items.forEach(function (item) {
+          var folder = item.getAttribute('data-folder');
+          var text = (item.getAttribute('data-search') || '') + ' ' + item.textContent.toLowerCase();
+          var matchesFolder = activeFolder === 'all' || folder === activeFolder;
+          var matchesQuery = !q || text.indexOf(q) !== -1;
+          if (matchesFolder && matchesQuery) item.classList.remove('hidden');
+          else item.classList.add('hidden');
+        });
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFolder = chip.getAttribute('data-folder');
+          chips.forEach(function (other) {
+            var isSel = other === chip;
+            other.setAttribute('aria-selected', isSel ? 'true' : 'false');
+            if (isSel) {
+              other.classList.add('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.remove('bg-dark-surface-container', 'text-dark-on-surface');
+            } else {
+              other.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+              other.classList.add('bg-dark-surface-container', 'text-dark-on-surface');
+            }
+          });
+          filterBookmarks();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', filterBookmarks);
+      }
+    })();
+  </script>
+
+
+</body></html>

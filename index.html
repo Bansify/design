@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bansify Design System — Universal UI</title>
+<link rel="stylesheet" href="shared/theme.css">
+<style>
+  :root {
+    --primary: #C2C0FF; --on-primary: #1D1779;
+    --bg: #121118; --surface: #1B1A22; --surface-2: #201E28;
+    --on-surface: #E6E3EE; --on-surface-variant: #C7C4D3;
+    --outline: #464452; --brand: #4B46C8;
+    --card-blue: #D3E2FC; --card-purple: #E8D5FC; --card-cyan: #CDEAF4;
+    --card-peach: #F3DDC4; --card-mint: #CDEFD8; --card-rose: #F6D4E3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--on-surface);
+    font-family: 'Instrument Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1400px; margin: 0 auto; padding: 48px 32px 80px; }
+  header.hero { border-bottom: 1px solid var(--outline); padding-bottom: 28px; margin-bottom: 32px; }
+  .eyebrow {
+    font-family: 'Source Code Pro', monospace; font-size: 12px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--primary); margin-bottom: 12px;
+  }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.05; letter-spacing: -.02em; margin: 0 0 14px;
+  }
+  .lede { color: var(--on-surface-variant); font-size: 16px; line-height: 1.6; max-width: 62ch; margin: 0; }
+  .stats { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 26px; }
+  .stat b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 26px; }
+  .stat span { font-size: 12px; color: var(--on-surface-variant); text-transform: uppercase; letter-spacing: .1em; }
+  .bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 32px 0 28px; }
+  .chip {
+    border: 1px solid var(--outline); background: transparent; color: var(--on-surface-variant);
+    padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 500;
+    cursor: pointer; font-family: inherit; transition: all .15s ease;
+  }
+  .chip:hover { border-color: var(--primary); color: var(--on-surface); }
+  .chip.on { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+  .search {
+    margin-left: auto; background: var(--surface); border: 1px solid var(--outline);
+    color: var(--on-surface); padding: 10px 16px; border-radius: 999px;
+    font-family: inherit; font-size: 13px; min-width: 220px;
+  }
+  .search:focus { outline: 2px solid var(--primary); outline-offset: 1px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--outline); border-radius: 20px;
+    overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column;
+    transition: transform .18s ease, border-color .18s ease;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--primary); }
+  .frame {
+    height: 300px; background: var(--surface-2); overflow: hidden; position: relative;
+    display: flex; justify-content: center; padding-top: 12px;
+  }
+  .frame iframe {
+    width: 390px; height: 844px; border: 0; transform: scale(.42); transform-origin: top center;
+    border-radius: 22px; pointer-events: none; flex: 0 0 auto;
+  }
+  .meta { padding: 14px 16px 16px; border-top: 1px solid var(--outline); }
+  .meta h3 { font-family: 'Space Grotesk', sans-serif; font-size: 14px; margin: 0 0 6px; font-weight: 600; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+    padding: 3px 8px; border-radius: 6px; background: var(--surface-2); color: var(--on-surface-variant);
+  }
+  .tag.dark { background: var(--brand); color: #fff; }
+  .empty { color: var(--on-surface-variant); padding: 60px 0; text-align: center; }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--outline);
+           font-size: 13px; color: var(--on-surface-variant); }
+  footer a { color: var(--primary); text-decoration: none; }
+  @media (max-width: 640px) { .wrap { padding: 32px 18px 60px; } .search { margin-left: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Bansify · Design System</div>
+    <h1>Universal UI, every Bansify app.</h1>
+    <p class="lede">One shared design language — tokens, type scale and components — used across Browser,
+      Account, Drive, Mail, Notes and Pay. Every screen below is a live, self-contained HTML file built on the
+      same Tailwind config and the same Material-inspired token set.</p>
+    <div class="stats">
+      <div class="stat"><b id="s-count">0</b><span>Screens</span></div>
+      <div class="stat"><b>7</b><span>Apps</span></div>
+      <div class="stat"><b>2</b><span>Themes</span></div>
+      <div class="stat"><b>1</b><span>Token source</span></div>
+    </div>
+  </header>
+
+  <div class="bar" id="chips"></div>
+  <input class="search" id="q" type="search" placeholder="Search screens…" aria-label="Search screens">
+  <div class="grid" id="grid" style="margin-top:26px"></div>
+  <div class="empty" id="empty" hidden>No screen matches that filter.</div>
+
+  <footer>
+    Tokens: <a href="design-system/bansify-design-system.md">bansify-design-system.md</a> ·
+    <a href="design-system/tokens.css">tokens.css</a> ·
+    <a href="design-system/tokens.json">tokens.json</a> ·
+    Shared config: <a href="shared/tailwind.config.js">tailwind.config.js</a>
+  </footer>
+</div>
+
+<script>
+const SCREENS = [{"title": "Home", "app": "browser", "path": "apps/browser/home/index.html", "dark": false}, {"title": "Home \u2014 Dark", "app": "browser", "path": "apps/browser/home/dark.html", "dark": true}, {"title": "Browser Menu", "app": "browser", "path": "apps/browser/browser-menu/index.html", "dark": false}, {"title": "Browser Menu \u2014 Dark", "app": "browser", "path": "apps/browser/browser-menu/dark.html", "dark": true}, {"title": "Site Settings", "app": "browser", "path": "apps/browser/site-settings/index.html", "dark": false}, {"title": "Site Settings \u2014 Dark", "app": "browser", "path": "apps/browser/site-settings/dark.html", "dark": true}, {"title": "Appearance", "app": "browser", "path": "apps/browser/appearance/index.html", "dark": false}, {"title": "Appearance \u2014 Dark", "app": "browser", "path": "apps/browser/appearance/dark.html", "dark": true}, {"title": "Bookmarks", "app": "browser", "path": "apps/browser/bookmarks/index.html", "dark": false}, {"title": "Bookmarks \u2014 Dark", "app": "browser", "path": "apps/browser/bookmarks/dark.html", "dark": true}, {"title": "Tab Switcher", "app": "browser", "path": "apps/browser/tab-switcher/index.html", "dark": false}, {"title": "Tab Switcher \u2014 Dark", "app": "browser", "path": "apps/browser/tab-switcher/dark.html", "dark": true}, {"title": "Settings", "app": "browser", "path": "apps/browser/settings/index.html", "dark": false}, {"title": "Settings \u00b7 List", "app": "browser", "path": "apps/browser/settings/list.html", "dark": false}, {"title": "Settings \u00b7 List \u2014 Dark", "app": "browser", "path": "apps/browser/settings/list-dark.html", "dark": true}, {"title": "Settings \u00b7 Flagship", "app": "browser", "path": "apps/browser/settings/flagship.html", "dark": false}, {"title": "Settings \u00b7 Stylish Pro", "app": "browser", "path": "apps/browser/settings/stylish-pro.html", "dark": false}, {"title": "Settings \u00b7 Bento \u2014 Dark", "app": "browser", "path": "apps/browser/settings/bento-dark.html", "dark": true}, {"title": "Account Home", "app": "account", "path": "apps/account/home/index.html", "dark": false}, {"title": "Contact Info", "app": "account", "path": "apps/account/contact-info/index.html", "dark": false}, {"title": "Menu Drawer", "app": "account", "path": "apps/account/menu-drawer/index.html", "dark": false}, {"title": "Sign In \u00b7 2FA", "app": "account", "path": "apps/account/sign-in-2fa/index.html", "dark": false}, {"title": "My Drive", "app": "drive", "path": "apps/drive/my-drive/index.html", "dark": false}, {"title": "File Details", "app": "drive", "path": "apps/drive/file-details/index.html", "dark": false}, {"title": "Menu Drawer", "app": "drive", "path": "apps/drive/menu-drawer/index.html", "dark": false}, {"title": "Inbox", "app": "mail", "path": "apps/mail/inbox/index.html", "dark": false}, {"title": "Email Detail", "app": "mail", "path": "apps/mail/email-detail/index.html", "dark": false}, {"title": "Menu Drawer", "app": "mail", "path": "apps/mail/menu-drawer/index.html", "dark": false}, {"title": "All Notes", "app": "notes", "path": "apps/notes/all-notes/index.html", "dark": false}, {"title": "Note Editor", "app": "notes", "path": "apps/notes/editor/index.html", "dark": false}, {"title": "Checkout \u00b7 Payment", "app": "pay", "path": "apps/pay/checkout-payment/index.html", "dark": false}, {"title": "Subscriptions & Plans", "app": "pay", "path": "apps/pay/subscriptions-plans/index.html", "dark": false}, {"title": "Billing & Invoices", "app": "pay", "path": "apps/pay/billing-invoices/index.html", "dark": false}, {"title": "About Bansify", "app": "shared", "path": "apps/shared/about-bansify/index.html", "dark": false}, {"title": "About Bansify \u2014 Dark", "app": "shared", "path": "apps/shared/about-bansify/dark.html", "dark": true}];
+const APPS = [["all", "All"], ["browser", "Browser"], ["account", "Account"], ["drive", "Drive"], ["mail", "Mail"], ["notes", "Notes"], ["pay", "Pay"], ["shared", "Shared"]];
+let app = 'all', q = '';
+
+const grid = document.getElementById('grid');
+const chips = document.getElementById('chips');
+const search = document.getElementById('q');
+const empty = document.getElementById('empty');
+
+APPS.forEach(([id, label]) => {
+  const b = document.createElement('button');
+  b.className = 'chip' + (id === 'all' ? ' on' : '');
+  b.textContent = label;
+  b.dataset.app = id;
+  b.onclick = () => {
+    app = id;
+    [...chips.querySelectorAll('.chip')].forEach(c => c.classList.toggle('on', c.dataset.app === id));
+    render();
+  };
+  chips.appendChild(b);
+});
+
+search.oninput = () => { q = search.value.trim().toLowerCase(); render(); };
+
+function render() {
+  const list = SCREENS.filter(s =>
+    (app === 'all' || s.app === app) &&
+    (!q || s.title.toLowerCase().includes(q) || s.app.includes(q)));
+  grid.innerHTML = list.map(s => `
+    <a class="card" href="${s.path}" target="_blank" rel="noopener">
+      <div class="frame"><iframe src="${s.path}" loading="lazy" title="${s.title}" tabindex="-1"></iframe></div>
+      <div class="meta">
+        <h3>${s.title}</h3>
+        <div class="tags"><span class="tag">${s.app}</span>${s.dark ? '<span class="tag dark">dark</span>' : '<span class="tag">light</span>'}</div>
+      </div>
+    </a>`).join('');
+  document.getElementById('s-count').textContent = SCREENS.length;
+  empty.hidden = list.length > 0;
+}
+render();
+</script>
+</body>
+</html>

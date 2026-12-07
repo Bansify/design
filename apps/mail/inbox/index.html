@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bansify Mail — Inbox</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="min-h-[884px] w-full max-w-md mx-auto flex flex-col bg-dark-surface relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Subtle Top-Right Scalloped Watermark -->
+    <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -top-8 -right-10 w-52 h-52 text-dark-on-surface opacity-5">
+      <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+    </svg>
+
+    <!-- Expressive Mail Search Header -->
+    <header class="relative z-10 px-page-margin pt-gutter-lg pb-gutter-sm flex flex-col gap-gutter-md">
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="return false;" class="w-full flex items-center gap-gutter-sm rounded-full bg-dark-surface-container px-gutter-sm py-gutter-xs focus-within:ring-2 focus-within:ring-dark-primary transition-colors duration-state-change ease-state-change">
+        <button data-component-id="button-icon-menu" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open mail navigation" class="relative inline-flex items-center justify-center w-10 h-10 text-dark-on-surface hover:opacity-80 shrink-0 transition-opacity duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-dark-surface-container-high">
+            <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+          </svg>
+          <span class="material-symbols-outlined icon-md relative z-10" aria-hidden="true">menu</span>
+        </button>
+
+        <input type="search" aria-label="Search mail" placeholder="Search mail" class="w-full bg-transparent border-0 p-0 text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:ring-0">
+
+        <button data-component-id="button-icon-account" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pawan Gothwad account" class="relative inline-flex items-center justify-center w-10 h-10 shrink-0 hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+          <svg aria-hidden="true" viewBox="0 0 100 100" class="absolute inset-0 w-full h-full text-dark-surface-container-high">
+            <path fill="currentColor" d="M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z"></path>
+          </svg>
+          <span class="relative z-10 w-7 h-7 rounded-full bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md">P</span>
+          </span>
+        </button>
+      </form>
+
+      <!-- Inbox Toolbar Row -->
+      <div class="flex items-center justify-between px-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Select all messages" class="inline-flex items-center gap-gutter-2xs text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">check_box_outline_blank</span>
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">arrow_drop_down</span>
+          </button>
+          <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Inbox</h1>
+          <span data-design-text-token="mono-sm" class="px-gutter-sm py-gutter-2xs rounded-full bg-card-mint text-on-card-mint font-mono text-mono-sm tabular-nums">28</span>
+        </div>
+
+        <button type="button" aria-label="Refresh inbox" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface-variant hover:bg-dark-surface-container-high hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined icon-md" aria-hidden="true">refresh</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Grouped Message List -->
+    <main class="relative z-10 flex-1 px-page-margin pb-gutter-xl flex flex-col gap-gutter-md">
+      <div class="relative overflow-hidden rounded-lg">
+        <!-- Subtle Scalloped Watermark -->
+        <svg aria-hidden="true" viewBox="0 0 100 100" class="pointer-events-none absolute -right-12 top-16 w-56 h-56 text-dark-on-surface opacity-5 z-10">
+          <path fill="currentColor" d="M50,2 C57,2 60,9 67,11 C74,13 80,8 85,15 C90,22 86,29 89,36 C92,43 99,45 98,53 C97,61 90,63 87,70 C84,77 88,84 82,89 C76,94 69,90 62,93 C55,96 53,100 45,98 C37,96 36,89 29,87 C22,85 16,89 11,83 C6,77 10,70 7,63 C4,56 0,53 2,45 C4,37 11,36 13,29 C15,22 10,16 17,11 C24,6 31,10 38,7 C45,4 43,2 50,2 Z"></path>
+        </svg>
+
+        <ul class="w-full flex flex-col gap-gutter-2xs">
+          <!-- Unread Row 1 -->
+          <li>
+            <a href="#mail-1" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-t-lg rounded-b-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">I</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs min-w-0">
+                    <span class="w-2 h-2 rounded-full bg-card-mint shrink-0" aria-label="Unread"></span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface truncate">Internxt</span>
+                  </div>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-card-mint shrink-0 tabular-nums">4:42 pm</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface truncate">The NSA just told Big Tech to catch up with us</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Unread Row 2 -->
+          <li>
+            <a href="#mail-2" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">I</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs min-w-0">
+                    <span class="w-2 h-2 rounded-full bg-card-mint shrink-0" aria-label="Unread"></span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface truncate">Internxt</span>
+                  </div>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-card-mint shrink-0 tabular-nums">4 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface truncate">Last hours: Ultimate 5TB at 90% off</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Read Row 3 -->
+          <li>
+            <a href="#mail-3" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-mint text-on-card-mint flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">G</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant truncate">GitHub</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-outline shrink-0 tabular-nums">3 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">[Bansify] Release v1.0.190 published</span>
+                  <span class="material-symbols-outlined icon-sm text-card-peach shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Read Row 4 -->
+          <li>
+            <a href="#mail-4" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-peach text-on-card-peach flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">B</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant truncate">Bansify Cloud</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-outline shrink-0 tabular-nums">3 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">Your weekly privacy &amp; ad-block digest</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Unread Row 5 -->
+          <li>
+            <a href="#mail-5" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-rose text-on-card-rose flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">I</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs min-w-0">
+                    <span class="w-2 h-2 rounded-full bg-card-mint shrink-0" aria-label="Unread"></span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface truncate">Internxt</span>
+                  </div>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-card-mint shrink-0 tabular-nums">2 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface truncate">48 hours left: Your 90% OFF is expiring</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Read Row 6 -->
+          <li>
+            <a href="#mail-6" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-cyan text-on-card-cyan flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">C</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface-variant truncate">Cloudflare</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-outline shrink-0 tabular-nums">2 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant truncate">DNS analytics report for bansify.com</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+
+          <!-- Unread Row 7 -->
+          <li>
+            <a href="#mail-7" class="w-full flex items-start gap-gutter-md px-gutter-lg py-gutter-md bg-dark-surface-container hover:bg-dark-surface-container-high rounded-t-sm rounded-b-lg transition-colors duration-state-change ease-state-change">
+              <span class="w-10 h-10 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0">
+                <span data-design-text-token="title-md" class="font-title text-title-md">I</span>
+              </span>
+              <div class="flex-1 min-w-0 flex flex-col gap-gutter-2xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-xs min-w-0">
+                    <span class="w-2 h-2 rounded-full bg-card-mint shrink-0" aria-label="Unread"></span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface truncate">Internxt</span>
+                  </div>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-card-mint shrink-0 tabular-nums">1 Dec</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface truncate">What people feel after switching to Internxt</span>
+                  <span class="material-symbols-outlined icon-sm text-dark-outline shrink-0" aria-hidden="true">star_border</span>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <!-- Expressive Floating Compose Pill -->
+    <div class="fixed bottom-gutter-lg right-page-margin z-20">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-card-mint text-on-card-mint hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+        <span class="material-symbols-outlined icon-md" aria-hidden="true">edit</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Compose</span>
+      </button>
+    </div>
+
+  </div>
+
+
+
+</body></html>

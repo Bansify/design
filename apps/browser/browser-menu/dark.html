@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser Menu — Bansify (Dark)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../../shared/tailwind.config.js"></script>
+  <link rel="stylesheet" href="../../../shared/theme.css">
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto bg-dark-surface overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Underlying Bansify Home Screen (partially visible on left & bottom) -->
+    <div class="absolute inset-0 w-full flex flex-col select-none pointer-events-none" aria-hidden="true">
+      <header class="px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between">
+        <span class="w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined icon-md">home</span>
+        </span>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined icon-md">account_circle</span>
+          </span>
+          <span class="w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface flex items-center justify-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md border-2 border-dark-on-surface rounded px-gutter-xs leading-tight">15</span>
+          </span>
+          <span class="w-9 h-9 rounded-full bg-dark-surface-container text-dark-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined icon-md">more_vert</span>
+          </span>
+        </div>
+      </header>
+
+      <div class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col items-center gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-dark-on-surface">Bansify</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-dark-primary"></span>
+        </div>
+        <div class="w-full h-12 rounded-full bg-dark-surface-container flex items-center gap-gutter-sm px-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined icon-sm">search</span>
+          </span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Search or type web address</span>
+        </div>
+      </div>
+
+      <div class="px-page-margin grid grid-cols-3 gap-gutter-sm pb-gutter-md">
+        <div class="rounded-xl bg-card-purple text-on-card-purple p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined icon-sm">bookmark</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Bookmarks</span>
+        </div>
+        <div class="rounded-xl bg-card-blue text-on-card-blue p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined icon-sm">menu_book</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Reading</span>
+        </div>
+        <div class="rounded-xl bg-card-mint text-on-card-mint p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined icon-sm">visibility_off</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Incognito</span>
+        </div>
+      </div>
+
+      <div class="px-page-margin pb-gutter-md">
+        <div class="rounded-xl bg-dark-surface-container p-gutter-md flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">Most visited</span>
+          <div class="grid grid-cols-5 gap-gutter-sm">
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-card-purple text-on-card-purple flex items-center justify-center font-title text-title-md">G</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">GitHub</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-card-peach text-on-card-peach flex items-center justify-center font-title text-title-md">R</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Reddit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-page-margin flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary">Recently visited</span>
+        <div class="rounded-xl bg-dark-surface-container p-gutter-md flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0 font-title text-title-md">A</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Authorize</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">accounts.bansify.com</span>
+          </div>
+        </div>
+        <div class="rounded-xl bg-dark-surface-container p-gutter-md flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-card-blue text-on-card-blue flex items-center justify-center shrink-0 font-title text-title-md">G</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Google Search</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">google.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Backdrop Scrim -->
+    <div class="absolute inset-0 bg-dark-surface-container-lowest/20 backdrop-blur-[1px]" aria-hidden="true"></div>
+
+    <!-- Chrome-Style Floating Right-Side Overflow Menu -->
+    <div class="relative z-10 flex justify-end pt-gutter-md pr-gutter-sm pb-gutter-xl pl-gutter-xl">
+      <div class="w-[288px] rounded-xl bg-dark-surface-container-low border border-dark-outline-variant/60 shadow-2xl p-gutter-sm flex flex-col gap-gutter-sm" role="menu" aria-label="Browser menu">
+
+        <!-- Top 5 Quick Navigation Action Pills -->
+        <div class="grid grid-cols-5 gap-gutter-2xs p-gutter-xs rounded-lg bg-dark-surface-container">
+          <button type="button" aria-label="Back" class="h-9 rounded-md flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_back</span>
+          </button>
+          <button type="button" aria-label="Forward" disabled class="h-9 rounded-md flex items-center justify-center text-dark-outline opacity-50 cursor-not-allowed">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">arrow_forward</span>
+          </button>
+          <button type="button" aria-label="Bookmark page" class="h-9 rounded-md flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">star</span>
+          </button>
+          <button type="button" aria-label="Download page" class="h-9 rounded-md flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">download</span>
+          </button>
+          <button type="button" aria-label="Reload page" class="h-9 rounded-md flex items-center justify-center text-dark-on-surface hover:bg-dark-surface-container-highest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-md" aria-hidden="true">refresh</span>
+          </button>
+        </div>
+
+        <!-- 2x2 Pastel Bento Quick Actions -->
+        <div class="grid grid-cols-2 items-stretch gap-gutter-xs">
+          <button type="button" role="menuitem" class="h-full flex items-center gap-gutter-xs p-gutter-sm rounded-lg bg-card-blue text-on-card-blue text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <span class="w-7 h-7 rounded-full bg-on-card-blue/10 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">add_box</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">New tab</span>
+          </button>
+
+          <button type="button" role="menuitem" class="h-full flex items-center gap-gutter-xs p-gutter-sm rounded-lg bg-card-purple text-on-card-purple text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <span class="w-7 h-7 rounded-full bg-on-card-purple/10 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">visibility_off</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Incognito</span>
+          </button>
+
+          <button type="button" role="menuitem" class="h-full flex items-center gap-gutter-xs p-gutter-sm rounded-lg bg-card-cyan text-on-card-cyan text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <span class="w-7 h-7 rounded-full bg-on-card-cyan/10 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">grid_view</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tab group</span>
+          </button>
+
+          <button type="button" role="menuitem" class="h-full flex items-center gap-gutter-xs p-gutter-sm rounded-lg bg-card-mint text-on-card-mint text-left hover:opacity-95 transition-opacity duration-state-change ease-state-change">
+            <span class="w-7 h-7 rounded-full bg-on-card-mint/10 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined icon-sm" aria-hidden="true">qr_code_scanner</span>
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Scan QR</span>
+          </button>
+        </div>
+
+        <!-- Library & Browsing Data -->
+        <div class="flex flex-col gap-gutter-2xs">
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-t-lg rounded-b-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">history</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">History</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-error shrink-0" aria-hidden="true">delete</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Delete browsing data</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">download_done</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Downloads</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">star</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Bookmarks</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Reading list</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-t-sm rounded-b-lg bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">devices</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Recent tabs</span>
+          </button>
+        </div>
+
+        <!-- Page Tools -->
+        <div class="flex flex-col gap-gutter-2xs">
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-t-lg rounded-b-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">share</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Share...</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">find_in_page</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Find in page</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">translate</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Translate...</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">chrome_reader_mode</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Reading mode</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">add_to_home_screen</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Add to Home screen</span>
+          </button>
+
+          <button type="button" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm text-dark-on-surface-variant shrink-0" aria-hidden="true">print</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface flex-1">Print...</span>
+          </button>
+
+          <button id="desktop-site-btn" type="button" role="menuitemcheckbox" aria-checked="false" class="w-full flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-t-sm rounded-b-lg bg-dark-surface-container hover:bg-dark-surface-container-high text-left transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined icon-sm text-dark-primary shrink-0" aria-hidden="true">desktop_windows</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Desktop site</span>
+            </span>
+            <span id="desktop-track" class="w-10 h-6 rounded-full bg-dark-surface-container-highest p-gutter-xs flex items-center justify-start transition-colors duration-state-change ease-state-change">
+              <span class="w-4 h-4 rounded-full bg-dark-on-surface-variant"></span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Settings & Help -->
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <button type="button" role="menuitem" class="flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-dark-primary text-dark-on-primary hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Settings</span>
+          </button>
+
+          <button type="button" role="menuitem" class="flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-lg bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined icon-sm" aria-hidden="true">help</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Help</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('desktop-site-btn');
+      var track = document.getElementById('desktop-track');
+      if (btn && track) {
+        var thumb = track.firstElementChild;
+        btn.addEventListener('click', function () {
+          var checked = btn.getAttribute('aria-checked') === 'true';
+          var next = !checked;
+          btn.setAttribute('aria-checked', next ? 'true' : 'false');
+          if (next) {
+            track.classList.add('bg-dark-primary', 'justify-end');
+            track.classList.remove('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.add('bg-dark-on-primary');
+            thumb.classList.remove('bg-dark-on-surface-variant');
+          } else {
+            track.classList.remove('bg-dark-primary', 'justify-end');
+            track.classList.add('bg-dark-surface-container-highest', 'justify-start');
+            thumb.classList.remove('bg-dark-on-primary');
+            thumb.classList.add('bg-dark-on-surface-variant');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
