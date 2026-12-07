@@ -110,7 +110,17 @@
 <script>
 const SCREENS = [{"title": "Home", "app": "browser", "path": "apps/browser/home/index.html", "dark": false}, {"title": "Home \u2014 Dark", "app": "browser", "path": "apps/browser/home/dark.html", "dark": true}, {"title": "Browser Menu", "app": "browser", "path": "apps/browser/browser-menu/index.html", "dark": false}, {"title": "Browser Menu \u2014 Dark", "app": "browser", "path": "apps/browser/browser-menu/dark.html", "dark": true}, {"title": "Site Settings", "app": "browser", "path": "apps/browser/site-settings/index.html", "dark": false}, {"title": "Site Settings \u2014 Dark", "app": "browser", "path": "apps/browser/site-settings/dark.html", "dark": true}, {"title": "Appearance", "app": "browser", "path": "apps/browser/appearance/index.html", "dark": false}, {"title": "Appearance \u2014 Dark", "app": "browser", "path": "apps/browser/appearance/dark.html", "dark": true}, {"title": "Bookmarks", "app": "browser", "path": "apps/browser/bookmarks/index.html", "dark": false}, {"title": "Bookmarks \u2014 Dark", "app": "browser", "path": "apps/browser/bookmarks/dark.html", "dark": true}, {"title": "Tab Switcher", "app": "browser", "path": "apps/browser/tab-switcher/index.html", "dark": false}, {"title": "Tab Switcher \u2014 Dark", "app": "browser", "path": "apps/browser/tab-switcher/dark.html", "dark": true}, {"title": "Settings", "app": "browser", "path": "apps/browser/settings/index.html", "dark": false}, {"title": "Settings \u00b7 List", "app": "browser", "path": "apps/browser/settings/list.html", "dark": false}, {"title": "Settings \u00b7 List \u2014 Dark", "app": "browser", "path": "apps/browser/settings/list-dark.html", "dark": true}, {"title": "Settings \u00b7 Flagship", "app": "browser", "path": "apps/browser/settings/flagship.html", "dark": false}, {"title": "Settings \u00b7 Stylish Pro", "app": "browser", "path": "apps/browser/settings/stylish-pro.html", "dark": false}, {"title": "Settings \u00b7 Bento \u2014 Dark", "app": "browser", "path": "apps/browser/settings/bento-dark.html", "dark": true}, {"title": "Account Home", "app": "account", "path": "apps/account/home/index.html", "dark": false}, {"title": "Contact Info", "app": "account", "path": "apps/account/contact-info/index.html", "dark": false}, {"title": "Menu Drawer", "app": "account", "path": "apps/account/menu-drawer/index.html", "dark": false}, {"title": "Sign In \u00b7 2FA", "app": "account", "path": "apps/account/sign-in-2fa/index.html", "dark": false}, {"title": "My Drive", "app": "drive", "path": "apps/drive/my-drive/index.html", "dark": false}, {"title": "File Details", "app": "drive", "path": "apps/drive/file-details/index.html", "dark": false}, {"title": "Menu Drawer", "app": "drive", "path": "apps/drive/menu-drawer/index.html", "dark": false}, {"title": "Inbox", "app": "mail", "path": "apps/mail/inbox/index.html", "dark": false}, {"title": "Email Detail", "app": "mail", "path": "apps/mail/email-detail/index.html", "dark": false}, {"title": "Menu Drawer", "app": "mail", "path": "apps/mail/menu-drawer/index.html", "dark": false}, {"title": "All Notes", "app": "notes", "path": "apps/notes/all-notes/index.html", "dark": false}, {"title": "Note Editor", "app": "notes", "path": "apps/notes/editor/index.html", "dark": false}, {"title": "Checkout \u00b7 Payment", "app": "pay", "path": "apps/pay/checkout-payment/index.html", "dark": false}, {"title": "Subscriptions & Plans", "app": "pay", "path": "apps/pay/subscriptions-plans/index.html", "dark": false}, {"title": "Billing & Invoices", "app": "pay", "path": "apps/pay/billing-invoices/index.html", "dark": false}, {"title": "About Bansify", "app": "shared", "path": "apps/shared/about-bansify/index.html", "dark": false}, {"title": "About Bansify \u2014 Dark", "app": "shared", "path": "apps/shared/about-bansify/dark.html", "dark": true}];
 const APPS = [["all", "All"], ["browser", "Browser"], ["account", "Account"], ["drive", "Drive"], ["mail", "Mail"], ["notes", "Notes"], ["pay", "Pay"], ["shared", "Shared"]];
-let app = 'all', q = '';
+const params = new URLSearchParams(location.search);
+let app = params.get('app') || 'all';
+let q = (params.get('q') || '').toLowerCase();
+
+function syncUrl() {
+  const p = new URLSearchParams();
+  if (app !== 'all') p.set('app', app);
+  if (q) p.set('q', q);
+  const qs = p.toString();
+  history.replaceState(null, '', qs ? '?' + qs : location.pathname);
+}
 
 const grid = document.getElementById('grid');
 const chips = document.getElementById('chips');
@@ -119,18 +129,20 @@ const empty = document.getElementById('empty');
 
 APPS.forEach(([id, label]) => {
   const b = document.createElement('button');
-  b.className = 'chip' + (id === 'all' ? ' on' : '');
+  b.className = 'chip' + (id === app ? ' on' : '');
   b.textContent = label;
   b.dataset.app = id;
   b.onclick = () => {
     app = id;
     [...chips.querySelectorAll('.chip')].forEach(c => c.classList.toggle('on', c.dataset.app === id));
+    syncUrl();
     render();
   };
   chips.appendChild(b);
 });
 
-search.oninput = () => { q = search.value.trim().toLowerCase(); render(); };
+search.value = q;
+search.oninput = () => { q = search.value.trim().toLowerCase(); syncUrl(); render(); };
 
 function render() {
   const list = SCREENS.filter(s =>
